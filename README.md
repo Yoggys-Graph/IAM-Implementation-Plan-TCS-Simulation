@@ -46,7 +46,7 @@ As a simulated cybersecurity consultant, I assessed TechCorp's current IAM matur
 
 ## Evidence
 
-![Detailed IAM implementation roadmap across six phases](screenshots/01-iam-implementation-roadmap.jpg)
+![Detailed IAM implementation roadmap across six phases](screenshots/01-iam-implementation-roadmap.png)
 
 ![IAM solution design for TechCorp covering SailPoint lifecycle management and Oracle RBAC](screenshots/02-iam-solution-design.jpg)
 
