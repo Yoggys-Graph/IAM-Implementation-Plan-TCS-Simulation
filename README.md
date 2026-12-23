@@ -54,10 +54,6 @@ As a simulated cybersecurity consultant, I assessed TechCorp's current IAM matur
 
 - [View IAM Implementation Plan Slides](https://docs.google.com/presentation/d/1KNogjPWqo-UagKngOU0XacHD1s48NoFU/edit?usp=drivesdk)
 
--  [View Project Google Doc.](https://docs.google.com/document/d/1smxWHIkObJAgu-ekcxEzJWiekfNyjDVBq3_GogZjarQ/edit?usp=drivesdk)
-
- [View Project Google Slides](https://docs.google.com/presentation/d/1KNogjPWqo-UagKngOU0XacHD1s48NoFU/edit?usp=drivesdk&ouid=109054288644193877969&rtpof=true&sd=true)
-
 ## Lessons Learned
 
 - IAM is a business process first: HR data quality drives provisioning quality.
