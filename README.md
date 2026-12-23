@@ -46,13 +46,17 @@ As a simulated cybersecurity consultant, I assessed TechCorp's current IAM matur
 
 ## Evidence
 
-![Detailed IAM implementation roadmap across six phases](screenshots/01-iam-implementation-roadmap.png)
+![Detailed IAM implementation roadmap across six phases](screenshots/01-iam-implementation-roadmap.jpg)
 
-![IAM solution design for TechCorp covering SailPoint lifecycle management and Oracle RBAC](screenshots/02-iam-solution-design.png)
+![IAM solution design for TechCorp covering SailPoint lifecycle management and Oracle RBAC](screenshots/02-iam-solution-design.jpg)
 
 ## Presentation
 
 - [View IAM Implementation Plan Slides](https://docs.google.com/presentation/d/1KNogjPWqo-UagKngOU0XacHD1s48NoFU/edit?usp=drivesdk)
+
+-  [View Project Google Doc.](https://docs.google.com/document/d/1smxWHIkObJAgu-ekcxEzJWiekfNyjDVBq3_GogZjarQ/edit?usp=drivesdk)
+
+ [View Project Google Slides](https://docs.google.com/presentation/d/1KNogjPWqo-UagKngOU0XacHD1s48NoFU/edit?usp=drivesdk&ouid=109054288644193877969&rtpof=true&sd=true)
 
 ## Lessons Learned
 
@@ -63,64 +67,3 @@ As a simulated cybersecurity consultant, I assessed TechCorp's current IAM matur
 ## Limitations
 
 This was a Forage simulation for a fictional client, TechCorp. No production IAM system was deployed and no real user data was involved.
-
-
-
-
-
-
-
-## 📌 Overview
-
-- This project showcases my successful completion of the “Manage Authorization” activity on Google Skills, where I achieved a perfect score of 100% using Linux.
-- It reflects my growing expertise in Identity & Access Management (IAM) and my commitment to building secure, scalable systems.
-- Completed a job simulation involving identity and access management (IAM) for Tata Consultancy Services, collaborating with a Cybersecurity Consulting team.
-- Acquired expertise in IAM principles, cybersecurity best practices, and strategic alignment with business objectives.
-- Delivered comprehensive documentation and presentations, showcasing the ability to communicate complex technical concepts effectively.
-
----
-
-## 🎯 Objective
-
-To demonstrate practical knowledge of:
-- Authorization concepts
-- Access control mechanisms
-- Security best practices in IAM systems
-- IAM assessment and design
-
----
-
-## 🏆 Achievement
-
-- ✅ Completed: Manage Authorization
-- 💯 Score: 100%
-- 📚 Platform: Google Skills
-- Certificate
-
----
-
-## 🧩 Key Concepts Covered
-
-- Role-Based Access Control (RBAC)
-- Principle of Least Privilege
-- Authentication vs Authorization
-- Permission Policies
-- Identity Governance Basics
-
----
-
-## 🛠️ Tools & Technologies
-
-- Linux (bash)
-- IAM Concepts (Google Cloud inspired)
-- PowerPoint (Google slides)
-- PDF
-
----
-
-![Google Skills Achievement](./assets/google-skills-achievement.jpg)
-
-![Google Skills Linux Manage Authorization]
-🧩 [View Project Google Doc.](https://docs.google.com/document/d/1smxWHIkObJAgu-ekcxEzJWiekfNyjDVBq3_GogZjarQ/edit?usp=drivesdk)
-
-🧩 [View Project Google Slides](https://docs.google.com/presentation/d/1KNogjPWqo-UagKngOU0XacHD1s48NoFU/edit?usp=drivesdk&ouid=109054288644193877969&rtpof=true&sd=true)
